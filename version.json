@@ -1,9 +1,9 @@
 {
- "version": "2.7.20",
- "notes": "- Burned-in subtitles: 千 (thousand) read as 干 by OCR is put right next to a number or before 万 / 块 / 元 (\"四干快\", \"拍卖干万\").\n- Burned-in subtitles: a fixed notice at the bottom of every frame (\"内容由AI生成 剧情纯属虚构 无不良引导\", read by OCR in pieces) is no longer taken for the subtitles – in 18岁化龙入海 EP001 not one subtitle was read, so the misheard \"这恶归\" was not corrected to \"这鳄龟\". AI Recap's blur finds the right line too.\n- Every API key is encrypted when the app starts – the Telegram token was encrypted only when a message was sent, so it could stay in plain text in settings.json.",
- "patch_url": "VoxDub_update_2.7.20.zip",
- "patch_sha256": "592fbda8d4918a0555ca898990e283f3553715ade7f31e347489e73e582386ee",
- "patch_sig": "_oboWwO0jWCAZrl0BkH1yt5BliqbFAuQTT-TVOHJnHG4DGRC7Wpt2zhPuoyY_dJx8Qax4GQzfTM0gcRjURRpAg",
+ "version": "2.7.21",
+ "notes": "- AI Recap: a section of the script Gemini did not answer is asked again, and Gemini gets up to 3 minutes for a script (75 s was too short: section 2 of 3 timed out and episodes 4–6 were missing from the recap). When it still does not answer, the recap is not made with a hole in the story – it says which episodes and to try again.\n- AI Recap: digits of another script and Thai / Lao letters in the Khmer script are put right (\"២۰۰ ដុំ\", \"៤៨៥ เส้น\"), and the parts of the story (setup … ending) run over the whole recap, not once per section.\n- AI Recap: the Khmer narration is asked at 15 letters a second (Piseth read 3,659 letters in 230 s – 13 asked too few, 8 minutes of 10 episodes came out 4:10), Gemini makes a script longer until it has 90% of the letters, and step 1 says how long a recap of the episodes chosen can be (at most 40% of them).",
+ "patch_url": "VoxDub_update_2.7.21.zip",
+ "patch_sha256": "8610dc7f2a27cff9e6b7c77cc1c8e2515618db4f43eca6cc08b5e9ff88580486",
+ "patch_sig": "NvyKZN0sNXCwD2jEUEkWcco4GRQEqsUQl-5CbOwvccmCMeKLk8WsIt-kK5UaNT8yla4h1s6IYHbGOPb8Qd-JAw",
  "patch_base": "2.3.1",
  "needs": []
 }
